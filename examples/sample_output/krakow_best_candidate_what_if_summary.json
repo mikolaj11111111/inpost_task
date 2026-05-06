@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-05-06T18:01:08.796834+00:00",
+  "summary": {
+    "grid_cells": 1303,
+    "existing_points": 763,
+    "mean_before_m": 609.19,
+    "mean_after_m": 585.67,
+    "mean_reduction_m": 23.52,
+    "median_reduction_m": 0.0,
+    "max_reduction_m": 1904.07,
+    "improved_cells": 35,
+    "improved_cells_pct": 2.69,
+    "new_point_nearest_cells": 35,
+    "new_point_nearest_pct": 2.69
+  },
+  "new_point": {
+    "latitude": 50.061322673374086,
+    "longitude": 20.10674744995343,
+    "label": "Najlepszy kandydat #1"
+  },
+  "bbox": {
+    "south": 49.967,
+    "west": 19.792,
+    "north": 50.126,
+    "east": 20.218
+  },
+  "top_areas": [
+    {
+      "grid_id": 1347,
+      "latitude": 50.061323,
+      "longitude": 20.106747,
+      "before_distance_m": 1904.07,
+      "after_distance_m": 0.0,
+      "improvement_m": 1904.07
+    },
+    {
+      "grid_id": 1408,
+      "latitude": 50.065814,
+      "longitude": 20.099753,
+      "before_distance_m": 2603.75,
+      "after_distance_m": 706.19,
+      "improvement_m": 1897.56
+    },
+    {
+      "grid_id": 1346,
+      "latitude": 50.061323,
+      "longitude": 20.099753,
+      "before_distance_m": 2327.02,
+      "after_distance_m": 499.28,
+      "improvement_m": 1827.73
+    },
+    {
+      "grid_id": 1409,
+      "latitude": 50.065814,
+      "longitude": 20.106747,
+      "before_distance_m": 2233.86,
+      "after_distance_m": 499.44,
+      "improvement_m": 1734.42
+    },
+    {
+      "grid_id": 1471,
+      "latitude": 50.070306,
+      "longitude": 20.106747,
+      "before_distance_m": 2617.95,
+      "after_distance_m": 998.88,
+      "improvement_m": 1619.08
+    },
+    {
+      "grid_id": 1470,
+      "latitude": 50.070306,
+      "longitude": 20.099753,
+      "before_distance_m": 2681.85,
+      "after_distance_m": 1116.69,
+      "improvement_m": 1565.16
+    },
+    {
+      "grid_id": 1345,
+      "latitude": 50.061323,
+      "longitude": 20.092759,
+      "before_distance_m": 2440.63,
+      "after_distance_m": 998.57,
+      "improvement_m": 1442.06
+    },
+    {
+      "grid_id": 1284,
+      "latitude": 50.056831,
+      "longitude": 20.099753,
+      "before_distance_m": 2132.93,
+      "after_distance_m": 706.22,
+      "improvement_m": 1426.71
+    },
+    {
+      "grid_id": 1407,
+      "latitude": 50.065814,
+      "longitude": 20.092759,
+      "before_distance_m": 2373.58,
+      "after_distance_m": 1116.46,
+      "improvement_m": 1257.12
+    },
+    {
+      "grid_id": 1472,
+      "latitude": 50.070306,
+      "longitude": 20.113742,
+      "before_distance_m": 2358.62,
+      "after_distance_m": 1116.69,
+      "improvement_m": 1241.93
+    }
+  ],
+  "note": "Wyniki opisują wyłącznie geograficzną odległość do najbliższego punktu. Nie uwzględniają populacji, popytu, kosztów ani ograniczeń biznesowych."
+}

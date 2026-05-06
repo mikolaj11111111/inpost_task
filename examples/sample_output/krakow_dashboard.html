@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InPost What-If Dashboard</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #111827; background: #f8fafc; }
+    header { padding: 16px 20px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+    h1 { margin: 0 0 8px; font-size: 22px; }
+    p { margin: 0; color: #4b5563; }
+    nav { display: flex; gap: 12px; padding: 12px 20px; background: #fff; border-bottom: 1px solid #e5e7eb; flex-wrap: wrap; }
+    a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
+    section { padding: 16px 20px 24px; }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    iframe { width: 100%; height: 760px; border: 1px solid #d1d5db; background: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>InPost New Point What-If Dashboard</h1>
+    <p>Najpierw ranking kandydatów, potem before/after dla najlepszego punktu.</p>
+  </header>
+  <nav>
+    <a href="krakow_candidate_scan_map.html" target="_blank">Mapa kandydatów</a>
+    <a href="krakow_best_candidate_what_if_map.html" target="_blank">Mapa before/after</a>
+    <a href="krakow_candidate_scan_summary.json" target="_blank">JSON kandydatów</a>
+    <a href="krakow_best_candidate_what_if_summary.json" target="_blank">JSON before/after</a>
+  </nav>
+  <section>
+    <h2>1. Ranking kandydatów</h2>
+    <iframe src="krakow_candidate_scan_map.html" title="Ranking kandydatów"></iframe>
+  </section>
+  <section>
+    <h2>2. Before/After dla najlepszego kandydata</h2>
+    <iframe src="krakow_best_candidate_what_if_map.html" title="Before after"></iframe>
+  </section>
+</body>
+</html>

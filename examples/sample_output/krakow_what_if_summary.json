@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-05-06T16:08:25.278477+00:00",
+  "summary": {
+    "grid_cells": 72,
+    "existing_points": 764,
+    "mean_before_m": 370.39,
+    "mean_after_m": 347.45,
+    "mean_reduction_m": 22.94,
+    "median_reduction_m": 0.0,
+    "max_reduction_m": 1018.91,
+    "improved_cells": 3,
+    "improved_cells_pct": 4.17,
+    "new_point_nearest_cells": 3,
+    "new_point_nearest_pct": 4.17
+  },
+  "new_point": {
+    "latitude": 50.012576,
+    "longitude": 19.86,
+    "label": "Hipotetyczny punkt GPS"
+  },
+  "bbox": {
+    "south": 50.0,
+    "west": 19.86,
+    "north": 50.045,
+    "east": 19.94
+  },
+  "top_areas": [
+    {
+      "grid_id": 18,
+      "latitude": 50.012576,
+      "longitude": 19.86,
+      "before_distance_m": 1018.95,
+      "after_distance_m": 0.04,
+      "improvement_m": 1018.91
+    },
+    {
+      "grid_id": 27,
+      "latitude": 50.018865,
+      "longitude": 19.86,
+      "before_distance_m": 1089.06,
+      "after_distance_m": 699.25,
+      "improvement_m": 389.81
+    },
+    {
+      "grid_id": 9,
+      "latitude": 50.006288,
+      "longitude": 19.86,
+      "before_distance_m": 942.1,
+      "after_distance_m": 699.17,
+      "improvement_m": 242.93
+    }
+  ],
+  "note": "Wyniki opisują wyłącznie geograficzną odległość do najbliższego punktu. Nie uwzględniają populacji, popytu, kosztów ani ograniczeń biznesowych."
+}
